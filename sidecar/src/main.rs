@@ -113,11 +113,19 @@ async fn pair(phone: Option<String>) -> Result<()> {
     }
     // Let post-login setup finish, then shut down cleanly: only shutdown() saves the new session.
     tokio::time::sleep(Duration::from_secs(5)).await;
-    bot.shutdown().await;
+    log_shutdown(bot.shutdown().await);
     let _ = std::fs::remove_file(&qr_file);
     let _ = std::fs::remove_file(Config::data_dir()?.join(LOGGED_OUT_FILE));
     println!("Linked. Start the sidecar with: hermes whatsapp-voice serve");
     Ok(())
+}
+
+/// Shutdown is what saves the device session; say so if it was incomplete, since a lost save can
+/// mean having to pair again.
+fn log_shutdown(report: whatsapp_rust::BotShutdownReport) {
+    if !report.is_clean() {
+        log::warn!("WhatsApp client shutdown was incomplete: {report:?}");
+    }
 }
 
 struct CallObserver {
@@ -233,6 +241,6 @@ async fn serve() -> Result<()> {
         _ = shutdown_signal() => Ok(()),
     };
     // Saves the device session and encryption state; exiting without it can lose them.
-    bot.shutdown().await;
+    log_shutdown(bot.shutdown().await);
     res
 }

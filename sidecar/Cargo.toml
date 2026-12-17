@@ -2,15 +2,15 @@
 name = "hermes-wa-voice"
 version = "0.2.3"
 edition = "2024"
-rust-version = "1.94"
+rust-version = "1.95"
 license = "MIT"
 description = "WhatsApp voice-call sidecar for Hermes: bridges linked-device calls to Gemini Live"
 repository = "https://github.com/bekzadkopelov/hermes-whatsapp-voice"
 publish = false
 
 [dependencies]
-# Pinned: the VoIP API moves quickly upstream.
-whatsapp-rust = { git = "https://github.com/oxidezap/whatsapp-rust", rev = "135e1aebf9d62c06da17ae4516a90554a472c60e", features = ["voip"] }
+# Pinned to the v0.8.0 release: the VoIP API moves quickly upstream.
+whatsapp-rust = { git = "https://github.com/oxidezap/whatsapp-rust", rev = "f326af669b36263a23ecbf682ab64580098b1faa", features = ["voip"] }
 anyhow = "1"
 axum = { version = "0.8", default-features = false, features = ["http1", "json", "tokio", "query"] }
 base64 = "0.22"
