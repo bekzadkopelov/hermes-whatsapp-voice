@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Please **do not open a public issue**. Report it privately through
-[GitHub's private vulnerability reporting](https://github.com/ashwanthbalakrishnan5/hermes-whatsapp-voice/security/advisories/new).
+[GitHub's private vulnerability reporting](https://github.com/bekzadkopelov/hermes-whatsapp-voice/security/advisories/new).
 You should get a reply within a week.
 
 Useful reports include the version, what an attacker can do, and steps to reproduce.

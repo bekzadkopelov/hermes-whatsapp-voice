@@ -3,13 +3,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ashwanthbalakrishnan5/hermes-whatsapp-voice/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/ashwanthbalakrishnan5/hermes-whatsapp-voice?color=25d366&label=release"></a>
-  <a href="https://github.com/ashwanthbalakrishnan5/hermes-whatsapp-voice/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/ashwanthbalakrishnan5/hermes-whatsapp-voice/ci.yml?branch=main&label=CI"></a>
+  <a href="https://github.com/bekzadkopelov/hermes-whatsapp-voice/releases/latest"><img alt="Release" src="https://img.shields.io/github/v/release/bekzadkopelov/hermes-whatsapp-voice?color=25d366&label=release"></a>
+  <a href="https://github.com/bekzadkopelov/hermes-whatsapp-voice/actions/workflows/ci.yml"><img alt="CI" src="https://img.shields.io/github/actions/workflow/status/bekzadkopelov/hermes-whatsapp-voice/ci.yml?branch=main&label=CI"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/github/license/ashwanthbalakrishnan5/hermes-whatsapp-voice?color=blue"></a>
   <a href="https://github.com/ashwanthbalakrishnan5/hermes-whatsapp-voice/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/ashwanthbalakrishnan5/hermes-whatsapp-voice?style=flat&color=f5c518"></a>
   <a href="https://github.com/NousResearch/hermes-agent"><img alt="Hermes plugin" src="https://img.shields.io/badge/Hermes-plugin-7c3aed"></a>
   <img alt="Linux and macOS" src="https://img.shields.io/badge/platforms-Linux%20%7C%20macOS-555">
 </p>
+
+> **About this fork.** This is a maintained fork of [ashwanthbalakrishnan5/hermes-whatsapp-voice](https://github.com/ashwanthbalakrishnan5/hermes-whatsapp-voice). It adds protection against spending Hermes tokens when the sidecar cannot stay connected to WhatsApp (persona briefing only after connecting, cached for 24h, and no restart loop after a WhatsApp logout). Fixes are also offered upstream. Releases and install commands below point to this fork.
 
 <p align="center">
   <a href="#quick-start"><b>Quick start</b></a> ·
@@ -119,7 +121,7 @@ transcript and timing (`hermes whatsapp-voice calls`).
 
 ```text
 Set up live WhatsApp voice calls for my Hermes by following this runbook step by step:
-https://raw.githubusercontent.com/ashwanthbalakrishnan5/hermes-whatsapp-voice/main/skills/setup/SKILL.md
+https://raw.githubusercontent.com/bekzadkopelov/hermes-whatsapp-voice/main/skills/setup/SKILL.md
 ```
 
 The [runbook](skills/setup/SKILL.md) is written for agents, and it stops to ask you only for your
@@ -129,7 +131,7 @@ number and to scan a QR code. After installing, Hermes can also load it as
 **Or by hand:**
 
 ```bash
-hermes plugins install ashwanthbalakrishnan5/hermes-whatsapp-voice --enable
+hermes plugins install bekzadkopelov/hermes-whatsapp-voice --enable
 ```
 
 #### 1. Set your number

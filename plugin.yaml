@@ -1,16 +1,16 @@
 name: hermes-whatsapp-voice
 label: WhatsApp Voice Calls
 kind: standalone
-version: 0.2.2
+version: 0.2.3
 manifest_version: 2
 api_version: 1
 description: >-
   Live voice calls with Hermes over WhatsApp. Call your bot's number and talk to
   Hermes, or let Hermes call you for things that matter. Uses a linked-device
   sidecar and Gemini Live speech-to-speech.
-author: Ashwanth Balakrishnan
+author: Ashwanth Balakrishnan (fork maintained by Bekzad Kopelov)
 license: MIT
-homepage: https://github.com/ashwanthbalakrishnan5/hermes-whatsapp-voice
+homepage: https://github.com/bekzadkopelov/hermes-whatsapp-voice
 tags: [whatsapp, voice, calls, gemini-live]
 platforms: [linux, macos]
 requires_hermes: ">=0.21.6"
